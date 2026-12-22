@@ -11,6 +11,8 @@ Use at your own risk.
 
 * Git
 * Rust toolchain
+* [Protocol Buffers compiler](https://protobuf.dev/installation/) (`protoc`) and the standard `.proto` files at build time
+  - On Debian or Ubuntu, install `protobuf-compiler` and `libprotobuf-dev`. Check that `protoc --version` works.
 * Compatible version of `mullvad-daemon` should be running for `mulltray` to communicate with
   - You can install `mullvad-daemon` from eg. [mullvadvpn-app](https://github.com/mullvad/mullvadvpn-app), your distro's package repositories, or [nixpkgs#mullvad](https://search.nixos.org/packages?query=mullvad&show=mullvad)
   - Not all versions are compatible – see [tags](https://github.com/Andriamanitra/mulltray/tags) for versions that are known to work
